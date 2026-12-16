@@ -5,7 +5,7 @@ import styles from './styles.module.css';
 const FeatureList = [
   {
     title: 'Secure by Design',
-    image: '/img/secure by design.png',
+    Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
     description: (
       <>
         Protect organizational resources through controlled access and authentication.
@@ -14,7 +14,7 @@ const FeatureList = [
   },
   {
     title: 'Focus on What Matters',
-    image: '/img/foucs on what matters.png',
+    Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
     description: (
       <>
         Everything you need to request, track, and review application access in one place.
@@ -23,7 +23,7 @@ const FeatureList = [
   },
   {
     title: 'Powered by React',
-    image: '/img/powered by react.png',
+    Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
     description: (
       <>
         A modern, responsive experience designed for seamless navigation and accessibility.
@@ -32,15 +32,11 @@ const FeatureList = [
   },
 ];
 
-function Feature({image, title, description}) {
+function Feature({Svg, title, description}) {
   return (
     <div className={clsx('col col--4')}>
       <div className="text--center">
-        <img
-          src={image}
-          className={styles.featureSvg}
-          alt={title}
-        />
+        <Svg className={styles.featureSvg} role="img" />
       </div>
       <div className="text--center padding-horiz--md">
         <Heading as="h3">{title}</Heading>

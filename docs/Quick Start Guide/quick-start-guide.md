@@ -19,8 +19,6 @@ Use this guide to get started with the Identity and Access Management applicatio
 
 1. Enter your corporate username.
 2. Enter your password.
-   
-   []()
 3. Complete MFA verification.
 4. Click **Sign In**.
    

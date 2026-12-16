@@ -13,7 +13,7 @@ Follow these steps:
 3. Right-click the installer.
 4. Select **Run as administrator**.
 
-![](/static/img/installer1.png)
+![](/img/installer1.png)
 
 5. Review and accept the license agreement.
 6. Select the installation directory.
@@ -21,5 +21,5 @@ Follow these steps:
 8. Wait for the installation to complete.
 9.  Click **Finish**.
 
-![](/static/img/installer3.png)
+![](/img/installer3.png)
     

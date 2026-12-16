@@ -1,3 +1,9 @@
+---
+id: Post-Installation Verification
+title: Post-Installation Verification
+sidebar_position: 5
+---
+
 # Post-Installation Verification
 
 Perform the following checks:

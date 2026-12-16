@@ -20,7 +20,7 @@ function HomepageHeader() {
           <Link
             className="button button--secondary button--lg"
             to="/docs/intro">
-            IAM Section - 5min ⏱️
+            Explore IAM - 5min ⏱️
           </Link>
         </div>
       </div>

@@ -1,3 +1,9 @@
+---
+id: Downloading the installation package
+title: Downloading the installation package
+sidebar_position: 2
+---
+
 # Downloading the Installation Package
 
 1. Open the approved software repository.

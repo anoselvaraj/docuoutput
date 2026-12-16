@@ -1,3 +1,9 @@
+---
+id: Document Information
+title: Document Information
+sidebar_position: 8
+---
+
 # Document Information
 
 | Attribute | Details |

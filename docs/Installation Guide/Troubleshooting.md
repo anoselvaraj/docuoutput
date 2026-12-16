@@ -1,3 +1,9 @@
+---
+id: Troubleshooting
+title: Troubleshooting
+sidebar_position: 7
+---
+
 # Troubleshooting
 
 <details>

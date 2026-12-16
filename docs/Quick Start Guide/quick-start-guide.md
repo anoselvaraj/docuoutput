@@ -1,4 +1,8 @@
-# IAM Application – Quick Start Guide
+---
+id: quick-start-guide
+title: Glance on IAM
+---
+
 
 **Purpose:** Help new employees quickly access the IAM application and submit their first access request without reading the complete user guide.
 

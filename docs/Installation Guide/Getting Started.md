@@ -1,4 +1,9 @@
-# IAM Application – Installation Guide
+---
+id: Getting Started
+title: Getting Started
+sidebar_position: 1
+---
+
 ## 1. Introduction
 
 This document provides instructions for installing and configuring the IAM application on a Windows server.

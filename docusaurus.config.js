@@ -83,7 +83,7 @@ const config = {
         respectPrefersColorScheme: true,
       },
       navbar: {
-        title: 'Smart IAM',
+        title: 'IAM Knowledge Center',
         logo: {
           alt: 'Smart IAM Logo',
           src: 'img/docu logo.png',
@@ -93,13 +93,7 @@ const config = {
             type: 'docSidebar',
             sidebarId: 'tutorialSidebar',
             position: 'left',
-            label: 'Tutorial',
-          },
-          {to: '/blog', label: 'Blog', position: 'left'},
-          {
-            href: 'https://github.com/facebook/docusaurus',
-            label: 'GitHub',
-            position: 'right',
+            label: 'IAM Documentation',
           },
         ],
       },
@@ -107,28 +101,28 @@ const config = {
         style: 'dark',
         links: [
           {
-            title: 'Docs',
+            title: 'Compliance',
             items: [
               {
-                label: 'Tutorial',
-                to: '/docs/intro',
+                label: 'GDPR',
+                href: 'https://www.ssh.com/academy/compliance/eu-gdpr',
               },
             ],
           },
           {
-            title: 'Community',
+            title: 'IAM Community',
             items: [
               {
-                label: 'Stack Overflow',
-                href: 'https://stackoverflow.com/questions/tagged/docusaurus',
+                label: 'Importance of IAM',
+                href: 'https://www.devoteam.com/expert-view/iam-identity-and-access-management/',
               },
               {
-                label: 'Discord',
-                href: 'https://discordapp.com/invite/docusaurus',
+                label: 'Privileged Identity Management',
+                href: 'https://www.ssh.com/academy/iam/what-is-pim',
               },
               {
-                label: 'X',
-                href: 'https://x.com/docusaurus',
+                label: 'Multi-factor Authentication',
+                href: 'https://www.ssh.com/academy/iam/multi-factor-authentication',
               },
             ],
           },
@@ -136,12 +130,12 @@ const config = {
             title: 'More',
             items: [
               {
-                label: 'Blog',
-                to: '/blog',
+                label: 'Zero Trust Architecture',
+                href: 'https://www.ssh.com/academy/iam/zero-trust-architecture',
               },
               {
-                label: 'GitHub',
-                href: 'https://github.com/facebook/docusaurus',
+                label: 'IAM vs PAM',
+                href: 'https://www.ssh.com/academy/pam/identity-access-management-vs-privileged-access-management',
               },
             ],
           },

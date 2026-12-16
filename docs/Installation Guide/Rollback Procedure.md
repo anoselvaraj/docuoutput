@@ -1,3 +1,9 @@
+---
+id: Rollback Procedure
+title: Rollback Procedure
+sidebar_position: 6
+---
+
 # Rollback Procedure
 
 If the installation fails:

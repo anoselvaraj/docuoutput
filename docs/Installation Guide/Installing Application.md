@@ -1,3 +1,9 @@
+---
+id: Installing the Application
+title: Installing the Application
+sidebar_position: 3
+---
+
 # Installing the Application
 
 Follow these steps:
@@ -10,4 +16,5 @@ Follow these steps:
 6. Select the installation directory.
 7. Click **Install**.
 8. Wait for the installation to complete.
-9. Click **Finish**.
+9.  Click **Finish**.
+    

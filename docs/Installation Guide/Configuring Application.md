@@ -1,3 +1,9 @@
+---
+id: Configuring the Application
+title: Configuring the Application
+sidebar_position: 4
+---
+
 # Configuring the Application
 
 After installation:

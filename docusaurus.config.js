@@ -10,8 +10,8 @@ import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'IAM Site',
-  tagline: 'IAM Site',
+  title: 'Smart IAM',
+  tagline: 'Secure Identity. Seamless Access',
   favicon: 'img/favicon.ico',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -83,10 +83,10 @@ const config = {
         respectPrefersColorScheme: true,
       },
       navbar: {
-        title: 'IAM Site',
+        title: 'Smart IAM',
         logo: {
-          alt: 'IAM Site Logo',
-          src: 'img/logo.svg',
+          alt: 'Smart IAM Logo',
+          src: 'img/docu logo.png',
         },
         items: [
           {
@@ -146,7 +146,7 @@ const config = {
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. IAM Site.`,
+        copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Smart IAM.`,
       },
       prism: {
         theme: prismThemes.github,
